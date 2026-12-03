@@ -1,11 +1,11 @@
 {
-  "last_run_utc": "2026-12-02 17:50",
-  "last_date": "2026-12-01",
-  "tickers_requested": 4442,
-  "tickers_loaded": 4442,
+  "last_run_utc": "2026-12-03 21:48",
+  "last_date": "2026-12-03",
+  "tickers_requested": 4418,
+  "tickers_loaded": 4418,
   "tickers_failed": 0,
-  "scan_hits": 133,
-  "industries_ranked": 114,
+  "scan_hits": 119,
+  "industries_ranked": 113,
   "scan_config": {
     "min_price": 5,
     "min_market_cap": 300000000,
@@ -24,5 +24,5 @@
     "trend": "stage2"
   },
   "r2000_source": "Proxy (Market-Cap-Rang 1001-3000)",
-  "universe_updated": "2026-11-26"
+  "universe_updated": "2026-12-03"
 }
