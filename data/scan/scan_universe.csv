@@ -29,6 +29,7 @@ CERT,Certara Inc.,Technology,Computer Software: Prepackaged Software
 CGON,CG Oncology Inc. Common stock,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 CLYM,Climb Bio Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 COKE,Coca-Cola Consolidated Inc.,Consumer Staples,Beverages (Production/Distribution)
+CPAY,Corpay Inc.,Consumer Discretionary,Business Services
 CRL,Charles River Laboratories International Inc.,Health Care,Biotechnology: Commercial Physical & Biological Resarch
 CTKB,Cytek Biosciences Inc.,Industrials,Biotechnology: Laboratory Analytical Instruments
 CVLT,Commvault Systems Inc.,Technology,Computer Software: Prepackaged Software
@@ -52,6 +53,7 @@ FROG,JFrog Ltd.,Technology,Computer Software: Prepackaged Software
 FTDR,Frontdoor Inc.,Consumer Discretionary,Diversified Commercial Services
 GCT,GigaCloud Technology Inc Class A,Consumer Discretionary,Catalog/Specialty Distribution
 GE,GE Aerospace,Technology,Consumer Electronics/Appliances
+GPN,Global Payments Inc.,Consumer Discretionary,Business Services
 HCSG,Healthcare Services Group Inc.,Health Care,Hospital/Nursing Management
 HNI,HNI Corporation,Consumer Discretionary,Office Equipment/Supplies/Services
 HTO,H2O America,Utilities,Water Supply
@@ -65,13 +67,16 @@ KTB,Kontoor Brands Inc. Common Stock ,Industrials,Garments and Clothing
 LILAK,Liberty Latin America Ltd.,Telecommunications,Cable & Other Pay Television Services
 LIND,Lindblad Expeditions Holdings Inc.,Consumer Discretionary,Transportation Services
 LLY,Eli Lilly and Company,Health Care,Biotechnology: Pharmaceutical Preparations
+LYFT,Lyft Inc.,Consumer Discretionary,Business Services
 LYV,Live Nation Entertainment Inc.,Consumer Discretionary,Services-Misc. Amusement & Recreation
 MANH,Manhattan Associates Inc.,Technology,Computer Software: Prepackaged Software
+MAX,MediaAlpha Inc.,Consumer Discretionary,Business Services
 MBX,MBX Biosciences Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 MITK,Mitek Systems Inc.,Technology,Computer peripheral equipment
 MRNA,Moderna Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 NWL,Newell Brands Inc.,Industrials,Plastic Products
 ORKA,Oruka Therapeutics Inc.,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
+PAY,Paymentus Holdings Inc.,Consumer Discretionary,Business Services
 PAYX,Paychex Inc.,Industrials,Diversified Commercial Services
 PCTY,Paylocity Holding Corporation,Technology,Computer Software: Prepackaged Software
 PENN,PENN Entertainment Inc.,Consumer Discretionary,Hotels/Resorts
@@ -82,10 +87,12 @@ PRGO,Perrigo Company plc,Health Care,Biotechnology: Pharmaceutical Preparations
 PVH,PVH Corp.,Industrials,Garments and Clothing
 PYPL,PayPal Holdings Inc.,Industrials,Diversified Commercial Services
 QLYS,Qualys Inc.,Technology,Computer Software: Prepackaged Software
+QNST,QuinStreet Inc.,Consumer Discretionary,Business Services
 RCL,Royal Caribbean Cruises Ltd.,Consumer Discretionary,Marine Transportation
 REYN,Reynolds Consumer Products Inc.,Consumer Discretionary,Containers/Packaging
 RL,Ralph Lauren Corporation,Industrials,Garments and Clothing
 RLAY,Relay Therapeutics Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+RMNI,Rimini Street Inc. (DE),Consumer Discretionary,Business Services
 RPD,Rapid7 Inc.,Technology,Computer Software: Prepackaged Software
 SBUX,Starbucks Corporation,Consumer Discretionary,Restaurants
 SGMT,Sagimet Biosciences Inc. Series A,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -116,5 +123,6 @@ VTRS,Viatris Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 WAB,Westinghouse Air Brake Technologies Corporation,Industrials,Railroads
 WAT,Waters Corporation,Industrials,Biotechnology: Laboratory Analytical Instruments
 WMG,Warner Music Group Corp.,Consumer Discretionary,Services-Misc. Amusement & Recreation
+XMTR,Xometry Inc.,Consumer Discretionary,Business Services
 ZBH,Zimmer Biomet Holdings Inc.,Health Care,Industrial Specialties
 ZYME,Zymeworks Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
