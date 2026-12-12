@@ -1,10 +1,10 @@
 {
-  "last_run_utc": "2026-12-11 11:48",
-  "last_date": "2026-12-10",
+  "last_run_utc": "2026-12-12 12:02",
+  "last_date": "2026-12-11",
   "tickers_requested": 4419,
   "tickers_loaded": 4419,
   "tickers_failed": 0,
-  "scan_hits": 87,
+  "scan_hits": 73,
   "industries_ranked": 114,
   "scan_config": {
     "min_price": 5,
