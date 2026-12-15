@@ -2,73 +2,86 @@ Ticker,Name,Sector,Industry
 ABNB,Airbnb Inc.,Consumer Discretionary,Diversified Commercial Services
 ABSI,Absci Corporation,Health Care,Biotechnology: Commercial Physical & Biological Resarch
 ADPT,Adaptive Biotechnologies Corporation,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+AGEN,Agenus Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 AMLX,Amylyx Pharmaceuticals Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+AMPL,Amplitude Inc.,Technology,Computer Software: Prepackaged Software
 ANET,Arista Networks Inc.,Telecommunications,Computer Communications Equipment
 ANRO,Alto Neuroscience Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+APPN,Appian Corporation,Technology,Computer Software: Prepackaged Software
 ARLO,Arlo Technologies Inc.,Consumer Discretionary,Diversified Commercial Services
 ARQT,Arcutis Biotherapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ATRC,AtriCure Inc.,Health Care,Medical/Dental Instruments
 BBNX,Beta Bionics Inc.,Health Care,Medical/Dental Instruments
+BLMN,Bloomin' Brands Inc.,Consumer Discretionary,Restaurants
 BR,Broadridge Financial Solutions Inc.,Consumer Discretionary,Business Services
-BXP,BXP Inc.,Real Estate,Real Estate Investment Trusts
+BTSG,BrightSpring Health Services Inc.,Health Care,Medical/Nursing Services
 CALY,Callaway Golf Company,Consumer Discretionary,Recreational Games/Products/Toys
 CBLL,CeriBell Inc.,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus
-CCI,Crown Castle Inc.,Real Estate,Real Estate Investment Trusts
-CDNA,CareDx Inc.,Health Care,Medical Specialities
-CHA,Chagee Holdings Limited American Depositary Shares,Consumer Discretionary,Restaurants
 CLYM,Climb Bio Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 CSCO,Cisco Systems Inc. Common Stock (DE),Telecommunications,Computer Communications Equipment
-DAL,Delta Air Lines Inc.,Consumer Discretionary,Air Freight/Delivery Services
+CXW,CoreCivic Inc.,Real Estate,Real Estate Investment Trusts
+DBX,Dropbox Inc.,Technology,Computer Software: Prepackaged Software
+DCTH,Delcath Systems Inc.,Health Care,Medical/Dental Instruments
+DHC,Diversified Healthcare Trust Common Shares of Beneficial Interest,Real Estate,Real Estate Investment Trusts
 DIN,Dine Brands Global Inc.,Consumer Discretionary,Restaurants
 DLTR,Dollar Tree Inc.,Consumer Discretionary,Department/Specialty Retail Stores
 DNTH,Dianthus Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+DUOL,Duolingo Inc.,Technology,Computer Software: Prepackaged Software
+ELVN,Enliven Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ENOV,Enovis Corporation,Health Care,Industrial Specialties
 ERAS,Erasca Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
-EXLS,ExlService Holdings Inc.,Consumer Discretionary,Business Services
+ETON,Eton Pharmaceuticals Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+EVC,Entravision Communications Corporation,Industrials,Broadcasting
 EXTR,Extreme Networks Inc.,Telecommunications,Computer Communications Equipment
 FOX,Fox Corporation,Industrials,Broadcasting
 FOXA,Fox Corporation,Industrials,Broadcasting
 FTNT,Fortinet Inc.,Technology,Computer peripheral equipment
+FWONK,Liberty Media Corporation Series C,Industrials,Broadcasting
 GCT,GigaCloud Technology Inc Class A,Consumer Discretionary,Catalog/Specialty Distribution
 GE,GE Aerospace,Technology,Consumer Electronics/Appliances
-GMAB,Genmab A/S ADS,Health Care,Biotechnology: Pharmaceutical Preparations
+GEN,Gen Digital Inc.,Technology,Computer Software: Prepackaged Software
 HAS,Hasbro Inc.,Consumer Discretionary,Recreational Games/Products/Toys
-HCSG,Healthcare Services Group Inc.,Health Care,Hospital/Nursing Management
 HNI,HNI Corporation,Consumer Discretionary,Office Equipment/Supplies/Services
-HSIC,Henry Schein Inc.,Health Care,Medical Specialities
+HQY,HealthEquity Inc.,Consumer Discretionary,Business Services
+INCY,Incyte Corp.,Health Care,Biotechnology: Commercial Physical & Biological Resarch
 INN,Summit Hotel Properties Inc.,Real Estate,Real Estate Investment Trusts
-IRD,Opus Genetics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 KNSA,Kiniksa Pharmaceuticals International plc Class A,Health Care,Biotechnology: Pharmaceutical Preparations
 KOD,Kodiak Sciences Inc,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 LFST,LifeStance Health Group Inc.,Health Care,Medical/Nursing Services
 LILAK,Liberty Latin America Ltd.,Telecommunications,Cable & Other Pay Television Services
+NAVN,Navan Inc.,Technology,Computer Software: Prepackaged Software
 NBIX,Neurocrine Biosciences Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+ORKA,Oruka Therapeutics Inc.,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
+OSW,OneSpaWorld Holdings Limited Common Shares,Consumer Discretionary,Hotels/Resorts
 PANW,Palo Alto Networks Inc.,Technology,Computer peripheral equipment
-PAR,PAR Technology Corporation,Miscellaneous,Office Equipment/Supplies/Services
-PAY,Paymentus Holdings Inc.,Consumer Discretionary,Business Services
-PEB,Pebblebrook Hotel Trust Common Shares of Beneficial Interest,Real Estate,Real Estate Investment Trusts
 PENN,PENN Entertainment Inc.,Consumer Discretionary,Hotels/Resorts
-PK,Park Hotels & Resorts Inc. Common Stock ,Consumer Discretionary,Hotels/Resorts
+PRAX,Praxis Precision Medicines Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+PRCH,Porch Group Inc.,Technology,Computer Software: Prepackaged Software
 PTGX,Protagonist Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+QLYS,Qualys Inc.,Technology,Computer Software: Prepackaged Software
+QNST,QuinStreet Inc.,Consumer Discretionary,Business Services
 QTTB,Q32 Bio Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+RCEL,Avita Medical Inc.,Health Care,Medical/Dental Instruments
 RELY,Remitly Global Inc.,Consumer Discretionary,Business Services
 RLAY,Relay Therapeutics Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
-RLJ,RLJ Lodging Trust Common Shares of Beneficial Interest $0.01 par value,Real Estate,Real Estate Investment Trusts
 ROIV,Roivant Sciences Ltd. Common Shares,Health Care,Biotechnology: Pharmaceutical Preparations
+RPD,Rapid7 Inc.,Technology,Computer Software: Prepackaged Software
+SAIL,SailPoint Inc.,Technology,Computer Software: Prepackaged Software
 SENS,Senseonics Holdings Inc.,Health Care,Medical/Dental Instruments
-SG,Sweetgreen Inc.,Consumer Discretionary,Restaurants
-SIBN,SI-BONE Inc.,Health Care,Medical/Dental Instruments
-SLG,SL Green Realty Corp,Real Estate,Real Estate Investment Trusts
-SLS,SELLAS Life Sciences Group Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
-SN,SharkNinja Inc.,Consumer Discretionary,Consumer Electronics/Appliances
+SGMT,Sagimet Biosciences Inc. Series A,Health Care,Biotechnology: Pharmaceutical Preparations
+SMMT,Summit Therapeutics Inc. Common Stock ,Health Care,Biotechnology: Pharmaceutical Preparations
 SNDA,Sonida Senior Living Inc.,Health Care,Hospital/Nursing Management
-TNGX,Tango Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+SONO,Sonos Inc.,Consumer Staples,Consumer Electronics/Appliances
+SYRE,Spyre Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+TARS,Tarsus Pharmaceuticals Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+TENB,Tenable Holdings Inc.,Technology,Computer Software: Prepackaged Software
+TNL,Travel   Leisure Co. Common  Stock,Consumer Discretionary,Hotels/Resorts
 TVTX,Travere Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 TXRH,Texas Roadhouse Inc.,Consumer Discretionary,Restaurants
+ULCC,Frontier Group Holdings Inc.,Consumer Discretionary,Air Freight/Delivery Services
 UNFI,United Natural Foods Inc.,Consumer Discretionary,Food Distributors
 VOR,Vor Biopharma Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 VSNT,Versant Media Group Inc. Class A Common Stock ,Industrials,Broadcasting
 WMG,Warner Music Group Corp.,Consumer Discretionary,Services-Misc. Amusement & Recreation
-XNCR,Xencor Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ZBH,Zimmer Biomet Holdings Inc.,Health Care,Industrial Specialties
 ZLAB,Zai Lab Limited American Depositary Shares,Health Care,Biotechnology: Pharmaceutical Preparations
