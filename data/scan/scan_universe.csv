@@ -1,105 +1,119 @@
 Ticker,Name,Sector,Industry
+A,Agilent Technologies Inc.,Industrials,Biotechnology: Laboratory Analytical Instruments
 ABNB,Airbnb Inc.,Consumer Discretionary,Diversified Commercial Services
+ACHC,Acadia Healthcare Company Inc.,Health Care,Medical Specialities
 ADPT,Adaptive Biotechnologies Corporation,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 AGEN,Agenus Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+AJG,Arthur J. Gallagher & Co.,Finance,Specialty Insurers
 AMLX,Amylyx Pharmaceuticals Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 AMPL,Amplitude Inc.,Technology,Computer Software: Prepackaged Software
 AMRX,Amneal Pharmaceuticals Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
-ANET,Arista Networks Inc.,Telecommunications,Computer Communications Equipment
-APPN,Appian Corporation,Technology,Computer Software: Prepackaged Software
+AMZN,Amazon.com Inc.,Consumer Discretionary,Catalog/Specialty Distribution
+ANRO,Alto Neuroscience Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ARLO,Arlo Technologies Inc.,Consumer Discretionary,Diversified Commercial Services
 ARQT,Arcutis Biotherapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ASTL,Algoma Steel Group Inc. Common Shares,Industrials,Steel/Iron Ore
 ATRC,AtriCure Inc.,Health Care,Medical/Dental Instruments
 AVAH,Aveanna Healthcare Holdings Inc.,Health Care,Medical/Nursing Services
 AVPT,AvePoint Inc.,Technology,Computer Software: Prepackaged Software
-BHVN,Biohaven Ltd. Common Shares ,Health Care,Biotechnology: Pharmaceutical Preparations
+BBIO,BridgeBio Pharma Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 BLMN,Bloomin' Brands Inc.,Consumer Discretionary,Restaurants
 BLZE,Backblaze Inc.,Technology,Computer Software: Prepackaged Software
-BMRN,BioMarin Pharmaceutical Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+BR,Broadridge Financial Solutions Inc.,Consumer Discretionary,Business Services
 BTSG,BrightSpring Health Services Inc.,Health Care,Medical/Nursing Services
-BXP,BXP Inc.,Real Estate,Real Estate Investment Trusts
-CALY,Callaway Golf Company,Consumer Discretionary,Recreational Games/Products/Toys
 CBLL,CeriBell Inc.,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus
 CDNA,CareDx Inc.,Health Care,Medical Specialities
 CDW,CDW Corporation,Consumer Discretionary,Catalog/Specialty Distribution
+CHDN,Churchill Downs Incorporated,Consumer Discretionary,Services-Misc. Amusement & Recreation
 CHKP,Check Point Software Technologies Ltd.,Technology,Computer Software: Prepackaged Software
 CLYM,Climb Bio Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 COKE,Coca-Cola Consolidated Inc.,Consumer Staples,Beverages (Production/Distribution)
 CPAY,Corpay Inc.,Consumer Discretionary,Business Services
 CRL,Charles River Laboratories International Inc.,Health Care,Biotechnology: Commercial Physical & Biological Resarch
+CRWD,CrowdStrike Holdings Inc.,Technology,Computer Software: Prepackaged Software
 CTKB,Cytek Biosciences Inc.,Industrials,Biotechnology: Laboratory Analytical Instruments
 CVLT,Commvault Systems Inc.,Technology,Computer Software: Prepackaged Software
-CVNA,Carvana Co.,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
-CXW,CoreCivic Inc.,Real Estate,Real Estate Investment Trusts
-DHC,Diversified Healthcare Trust Common Shares of Beneficial Interest,Real Estate,Real Estate Investment Trusts
-DLTR,Dollar Tree Inc.,Consumer Discretionary,Department/Specialty Retail Stores
+CYRX,CryoPort Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+DCTH,Delcath Systems Inc.,Health Care,Medical/Dental Instruments
+DNLI,Denali Therapeutics Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 DNTH,Dianthus Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+DRI,Darden Restaurants Inc.,Consumer Discretionary,Restaurants
 DUOL,Duolingo Inc.,Technology,Computer Software: Prepackaged Software
 ELVN,Enliven Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ENOV,Enovis Corporation,Health Care,Industrial Specialties
 ENTG,Entegris Inc.,Industrials,Plastic Products
 EOLS,Evolus Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
-EQIX,Equinix Inc. Common Stock REIT,Real Estate,Real Estate Investment Trusts
 ERAS,Erasca Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ETON,Eton Pharmaceuticals Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
-EWTX,Edgewise Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+EVER,EverQuote Inc.,Technology,Computer Software: Programming Data Processing
+EXEL,Exelixis Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+EXLS,ExlService Holdings Inc.,Consumer Discretionary,Business Services
 FFIV,F5 Inc.,Telecommunications,Computer Communications Equipment
+FNKO,Funko Inc.,Consumer Discretionary,Recreational Games/Products/Toys
+FOX,Fox Corporation,Industrials,Broadcasting
 FOXA,Fox Corporation,Industrials,Broadcasting
 FROG,JFrog Ltd.,Technology,Computer Software: Prepackaged Software
-FTNT,Fortinet Inc.,Technology,Computer peripheral equipment
+GCT,GigaCloud Technology Inc Class A,Consumer Discretionary,Catalog/Specialty Distribution
 GEN,Gen Digital Inc.,Technology,Computer Software: Prepackaged Software
 GH,Guardant Health Inc.,Health Care,Medical Specialities
+GM,General Motors Company,Industrials,Auto Manufacturing
+HCSG,Healthcare Services Group Inc.,Health Care,Hospital/Nursing Management
+HNI,HNI Corporation,Consumer Discretionary,Office Equipment/Supplies/Services
+HTHT,H World Group Limited American Depositary Shares,Consumer Discretionary,Hotels/Resorts
 HUM,Humana Inc.,Health Care,Medical Specialities
 IBM,International Business Machines Corporation,Technology,Computer Manufacturing
 ICLR,ICON plc,Health Care,Biotechnology: Commercial Physical & Biological Resarch
-IMVT,Immunovant Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+IDXX,IDEXX Laboratories Inc.,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 INNV,InnovAge Holding Corp.,Health Care,Medical/Nursing Services
 IRON,Disc Medicine Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 KD,Kyndryl Holdings Inc.,Technology,EDP Services
+KN,Knowles Corporation,Consumer Staples,Consumer Electronics/Appliances
 KNSA,Kiniksa Pharmaceuticals International plc Class A,Health Care,Biotechnology: Pharmaceutical Preparations
-KYMR,Kymera Therapeutics Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 LFST,LifeStance Health Group Inc.,Health Care,Medical/Nursing Services
 LIFE,Ethos Technologies Inc.,Finance,Specialty Insurers
-LILAK,Liberty Latin America Ltd.,Telecommunications,Cable & Other Pay Television Services
-LIVN,LivaNova PLC,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus
 MAX,MediaAlpha Inc.,Consumer Discretionary,Business Services
+MIRM,Mirum Pharmaceuticals Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 MRNA,Moderna Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+MRVI,Maravai LifeSciences Holdings Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+MTCH,Match Group Inc.,Technology,Computer Software: Programming Data Processing
 MYGN,Myriad Genetics Inc.,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 NABL,N-able Inc.,Technology,Computer Software: Prepackaged Software
 NAVN,Navan Inc.,Technology,Computer Software: Prepackaged Software
+NEXN,Nexxen International Ltd.,Technology,Computer Software: Programming Data Processing
+NTCT,NetScout Systems Inc.,Technology,EDP Services
+OABI,OmniAb Inc.,Health Care,Biotechnology: Commercial Physical & Biological Resarch
 OKTA,Okta Inc.,Technology,Computer Software: Prepackaged Software
 ORKA,Oruka Therapeutics Inc.,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
-OSPN,OneSpan Inc.,Technology,EDP Services
 PAY,Paymentus Holdings Inc.,Consumer Discretionary,Business Services
 PENN,PENN Entertainment Inc.,Consumer Discretionary,Hotels/Resorts
-PGNY,Progyny Inc.,Health Care,Misc Health and Biotechnology Services
-PRAX,Praxis Precision Medicines Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
+PLTR,Palantir Technologies Inc.,Technology,Computer Software: Prepackaged Software
 PRCH,Porch Group Inc.,Technology,Computer Software: Prepackaged Software
+PRVA,Privia Health Group Inc.,Health Care,Medical/Nursing Services
 PTGX,Protagonist Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 PTON,Peloton Interactive Inc.,Consumer Discretionary,Recreational Games/Products/Toys
+PTRN,Pattern Group Inc. Series A,Consumer Discretionary,Catalog/Specialty Distribution
 QLYS,Qualys Inc.,Technology,Computer Software: Prepackaged Software
 QNST,QuinStreet Inc.,Consumer Discretionary,Business Services
 RCEL,Avita Medical Inc.,Health Care,Medical/Dental Instruments
 RELY,Remitly Global Inc.,Consumer Discretionary,Business Services
 REPL,Replimune Group Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
-RPD,Rapid7 Inc.,Technology,Computer Software: Prepackaged Software
-SAIL,SailPoint Inc.,Technology,Computer Software: Prepackaged Software
 SBLK,Star Bulk Carriers Corp. Common Shares,Consumer Discretionary,Marine Transportation
 SENS,Senseonics Holdings Inc.,Health Care,Medical/Dental Instruments
-SGMT,Sagimet Biosciences Inc. Series A,Health Care,Biotechnology: Pharmaceutical Preparations
-SLG,SL Green Realty Corp,Real Estate,Real Estate Investment Trusts
+SHOP,Shopify Inc. Class A Subordinate Voting Shares,Technology,Computer Software: Prepackaged Software
+SIRI,SiriusXM Holdings Inc.,Consumer Discretionary,Broadcasting
+SLDE,Slide Insurance Holdings Inc.,Finance,Property-Casualty Insurers
+SMMT,Summit Therapeutics Inc. Common Stock ,Health Care,Biotechnology: Pharmaceutical Preparations
 SN,SharkNinja Inc.,Consumer Discretionary,Consumer Electronics/Appliances
-SNDA,Sonida Senior Living Inc.,Health Care,Hospital/Nursing Management
+SOLV,Solventum Corporation,Health Care,Medical/Dental Instruments
 SONO,Sonos Inc.,Consumer Staples,Consumer Electronics/Appliances
+STGW,Stagwell Inc.,Consumer Discretionary,Advertising
 STOK,Stoke Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 SUPN,Supernus Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
-SWIM,Latham Group Inc.,Industrials,Plastic Products
 SYRE,Spyre Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
-TARS,Tarsus Pharmaceuticals Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 TDOC,Teladoc Health Inc.,Health Care,Medical/Nursing Services
 TENB,Tenable Holdings Inc.,Technology,Computer Software: Prepackaged Software
 TIC,TIC Solutions Inc.,Consumer Discretionary,Business Services
+TIGO,Millicom International Cellular S.A.,Telecommunications,Telecommunications Equipment
 TKNO,Alpha Teknova Inc.,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 TNGX,Tango Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 TRGP,Targa Resources Inc.,Utilities,Natural Gas Distribution
@@ -107,8 +121,11 @@ TRVI,Trevi Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparati
 TVTX,Travere Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 UNFI,United Natural Foods Inc.,Consumer Discretionary,Food Distributors
 VOR,Vor Biopharma Inc.,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+VRSK,Verisk Analytics Inc.,Technology,EDP Services
+VRSN,VeriSign Inc.,Technology,EDP Services
 WAT,Waters Corporation,Industrials,Biotechnology: Laboratory Analytical Instruments
+WMG,Warner Music Group Corp.,Consumer Discretionary,Services-Misc. Amusement & Recreation
+WTW,Willis Towers Watson Public Limited Company,Finance,Specialty Insurers
 XMTR,Xometry Inc.,Consumer Discretionary,Business Services
-XNCR,Xencor Inc.,Health Care,Biotechnology: Pharmaceutical Preparations
 ZLAB,Zai Lab Limited American Depositary Shares,Health Care,Biotechnology: Pharmaceutical Preparations
 ZS,Zscaler Inc.,Technology,EDP Services
