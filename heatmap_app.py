@@ -401,9 +401,12 @@ def fetch_signals(tickers: tuple) -> pd.DataFrame:
     if not d:
         return pd.DataFrame()
     C, H, L, V = d["Close"], d["High"], d["Low"], d["Volume"]
+    O = d.get("Open")
     if isinstance(C, pd.Series):
         C = C.to_frame(tickers[0]); H = H.to_frame(tickers[0])
         L = L.to_frame(tickers[0]); V = V.to_frame(tickers[0])
+        if isinstance(O, pd.Series):
+            O = O.to_frame(tickers[0])
 
     # Session-Fortschritt (US-Boerse 9:30-16:00 ET) fuer Run-Rate
     now_et = pd.Timestamp.now(tz="America/New_York")
@@ -437,8 +440,13 @@ def fetch_signals(tickers: tuple) -> pd.DataFrame:
         atr14 = tr.ewm(alpha=1 / 14, adjust=False).mean().iloc[-1]
         ema21 = c.ewm(span=21, adjust=False).mean().iloc[-1]
         ext = (c.iloc[-1] - ema21) / atr14 if atr14 and atr14 > 0 else np.nan
+        # Change from the Open: letzter Kurs gegen Eroeffnung derselben Session
+        # (vor 9:30 ET und am Wochenende: die letzte abgeschlossene Session)
+        o_last = O[t].reindex(c.index).iloc[-1] if O is not None and t in O else np.nan
+        from_open = ((c.iloc[-1] / o_last - 1) * 100
+                     if pd.notna(o_last) and o_last > 0 else np.nan)
         out[t] = {"RVOL_live": rvol_live, "RVOL_prev": rvol_prev,
-                  "ATRext": ext}
+                  "ATRext": ext, "FromOpen": from_open}
     return pd.DataFrame(out).T
 
 
@@ -1232,7 +1240,8 @@ def col_rs_comp(v):
 
 
 VIEWS = ["Sector-Map", "Stock Map", "Futures / Makro", "OvsD", "Generaele",
-         "Breadth", "Correction Risk", "Scanner", "Theme Tracker", "Kalender", "Universum"]
+         "Breadth", "Correction Risk", "Scanner", "Leader-Baum", "ATR-Matrix",
+         "Theme Tracker", "Kalender", "Universum"]
 # Bewusst kein st.tabs: Streamlit fuehrt bei jedem Rerun ALLE Tab-Bloecke aus,
 # auch die unsichtbaren. Da in fast jedem Block ein Yahoo-Download steckt,
 # dauert ein Durchlauf so ueber eine Minute. Mit der Auswahl laeuft nur der
@@ -1390,9 +1399,13 @@ if view == "Sector-Map":
                 tbl_all.insert(pos + 1, "RS Rang", tbl_all.pop("RS_rank"))
                 tbl_all.insert(pos + 2, "RS +/20", tbl_all.pop("RS_pos"))
                 tbl_all = tbl_all.drop(columns=["RS_n"])
+            if "FromOpen" in tbl_all.columns:
+                tbl_all.insert(tbl_all.columns.get_loc("1D") + 1, "ab Open",
+                               tbl_all.pop("FromOpen"))
             tbl_all = (tbl_all.sort_values("1D", ascending=False)
                        .reset_index(drop=True))
-            pct_c = ["1D", "1W", "2W", "4W"]
+            pct_c = [c for c in ["1D", "ab Open", "1W", "2W", "4W"]
+                     if c in tbl_all.columns]
 
             def col_rvol(v):
                 if pd.isna(v):
@@ -1427,7 +1440,9 @@ if view == "Sector-Map":
                          height=42 + 35 * len(tbl_all))
             st.caption(
                 "Sortiert nach 1D · Spaltenkopf anklicken zum Umsortieren · Zeile "
-                "oder Ticker anklicken -> Detail-Chart darunter · "
+                "oder Ticker anklicken -> Detail-Chart darunter · ab Open = "
+                "letzter Kurs gegen den Eroeffnungskurs der Session (vor "
+                "15:30 Uhr DE: die letzte abgeschlossene Session) · "
                 "RVOL >= 1.5 hervorgehoben · RS Comp (14-Uhr-Briefing) = Mittel "
                 f"der Mehrleistung gegen {', '.join(RS_BENCH)} ueber "
                 f"{', '.join(map(str, RS_LOOKS))} Handelstage in ATR-Einheiten "
@@ -1527,8 +1542,12 @@ if view == "OvsD":
         tbl_o = tbl_o.rename(columns={"ATRext": "ATR-Ext",
                                       "RVOL_live": "RVOL live",
                                       "RVOL_prev": "RVOL VT"})
+        if "FromOpen" in tbl_o.columns:
+            tbl_o.insert(tbl_o.columns.get_loc("1D") + 1, "ab Open",
+                         tbl_o.pop("FromOpen"))
         tbl_o = tbl_o.sort_values("1D", ascending=False).reset_index(drop=True)
-        pct_o = ["1D", "1W", "2W", "4W"]
+        pct_o = [c for c in ["1D", "ab Open", "1W", "2W", "4W"]
+                 if c in tbl_o.columns]
 
         def col_rvol_o(v):
             if pd.isna(v):
@@ -2088,6 +2107,17 @@ def load_scanner_config() -> dict:
 if view == "Correction Risk":
     from tab_correction_risk import render_correction_risk_tab
     render_correction_risk_tab()
+
+# ----- Leader-Baum: Sektor > Theme > Industrie > Aktien (nur data/, kein Abruf) -----
+if view == "Leader-Baum":
+    from tab_leader_tree import render_leader_tree_tab
+    render_leader_tree_tab(load_scan_snapshot(), load_data_meta(),
+                           render_detail_chart)
+
+# ----- ATR-Matrix nach Steve Jacobs (Abstand zum SMA50 in ATR, nur data/) -----
+if view == "ATR-Matrix":
+    from atr_matrix import render_atr_matrix
+    render_atr_matrix(load_scan_snapshot())
 
 if view == "Scanner":
     snap = load_scan_snapshot()

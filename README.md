@@ -296,3 +296,21 @@ die 7x-Schwelle steckt bereits in der Ampel des Theme Trackers.
 Backtesting, Modelling und Pinescreener liegen ausserhalb einer
 Streamlit-Anzeige. Candle-Faerbung nach Stage im Detail-Chart waere der
 naechste sinnvolle Schritt.
+
+# Leader-Baum (Sektor > Theme > Industrie > Aktien)
+
+Nachbau von Steve Jacobs' "Leading Stocks in Leading Groups". Liest nur
+Dateien aus `data/`, kein Kursabruf in der App.
+
+- **Wk / Mth:** Rang 0-99 gegen alle Gruppen derselben Ebene, aus dem Median
+  der Wochen- bzw. Monatsperformance der Mitglieder ab 1 Mrd $.
+- **Score:** Wurzel aus Wk x Mth (aus seinem Screenshot zurueckgerechnet).
+- **Branchen:** Yahoo statt Nasdaq (`data/universe/yahoo_industry.csv`, der
+  Nachtlauf erneuert sie woechentlich). Raenge weichen deshalb von Sector-Map
+  und Scanner ab.
+- **Themes:** `industry_themes.csv` (Industry, Theme), frei editierbar.
+- **Standardfilter (eigene Annahmen):** Industrie Wk >= 70; Aktie RS >= 80,
+  Stage 2, Kurs > SMA50 > SMA200, hoechstens 15 % unter dem 52-Wochen-Hoch,
+  Umsatz >= 20 Mio $. Jacobs nennt seine Leader-Kriterien nicht.
+
+Tests: `pytest -q test_leader_tree.py`

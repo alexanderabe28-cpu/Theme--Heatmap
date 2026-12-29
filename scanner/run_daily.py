@@ -20,7 +20,7 @@ import os
 import pandas as pd
 
 from . import DATA_DIR, ROOT, SCAN_DIR
-from . import metrics, prices, scan, universe
+from . import metrics, prices, scan, universe, yahoo_industry
 
 BENCHMARKS = ["SPY", "QQQ", "IWM"]
 WARMUP_DAYS = 420          # Kalendertage fuer SMA200 + 20T-Steigung + 52W-Hoch
@@ -168,6 +168,13 @@ def main() -> None:
     hist = hist[hist["hit"]][["date", "Ticker"]]
     merge_csv(os.path.join(SCAN_DIR, "scan_history.csv"), hist,
               ["date", "Ticker"])
+
+    # Yahoo-Branchen fuer den Leader-Baum (woechentlich). Ein Fehler hier darf
+    # den Lauf nicht abbrechen – der Baum nutzt dann die alte Zuordnung.
+    try:
+        yahoo_industry.load_or_refresh()
+    except Exception as e:
+        print(f"[run] Yahoo-Branchen nicht erneuert: {e}")
 
     meta = {
         "last_run_utc": pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%d %H:%M"),
